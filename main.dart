@@ -145,7 +145,6 @@ class _HomePageState extends State<HomePage> {
 
   Future<void> _play(Track t, {List<Track>? queue}) async {
     try {
-      final list = queue ?? tracks;
       if (queue != null) {
         tracks
           ..clear()
