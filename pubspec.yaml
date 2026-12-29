@@ -1,0 +1,25 @@
+name: volna
+description: ВОЛНА — музыкальное приложение.
+publish_to: 'none'
+version: 1.2.0+3
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  just_audio: ^0.10.5
+  audio_session: ^0.2.2
+  shared_preferences: ^2.5.3
+  file_picker: ^10.3.3
+  path_provider: ^2.1.5
+  http: ^1.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
